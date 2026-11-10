@@ -203,4 +203,11 @@ mp.size();             // number of elements
             - position.second is 3.
 ======================================================================================================
 1. BFS IS USED IN GRAPHS WHEN SHORTEST PATH IS IN DISCUSSION.
+     AND AN IMP POINT TO REMEMBER IS THAT 
+          #####DFS: Recursion se neighbours explore karte ho.
+          ##### BFS: Queue mein neighbours push karte ho THATS WHY DFS KI TARAH NEIGHBOURS CHECK NHI KR SAKTE..GOT CONFUSED WHILE SOLVING LC 1091.
+
+Dono mein neighbour checking ka concept same hai.
+===============================================================================================================================================================
+
 
