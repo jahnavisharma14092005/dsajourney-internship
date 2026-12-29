@@ -1,1 +1,10 @@
-
+FIBBONACI SERIES - 0 1 1 2 3 5 8 - HERE 8 IS DEPENDENT ON 2 SUBPROBLEMS 3+5 ,, 5 ON 2+3 SO 
+                          fib(6)
+                       /        \
+                   fib(5)       fib(4)
+                  /     \       /    \
+              fib(4)  fib(3) fib(3) fib(2)
+              /   \
+          fib(3)  fib(2)
+  HERE IN THIS TREE WE CAN SEE THIS CAUSES OVERLAPPING SUBPROBLEM AS f(4) is calculated many times and f(3) too nd so on. 
+  @@ SO DP SOLVES THIS BY STORING RESULT OF SUBPROBLEMS TO AVOID REPEATED CALCULATION OF SUBPROBLEMS@@/
